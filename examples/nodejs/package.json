@@ -1,0 +1,17 @@
+{
+  "name": "lgtm-nodejs-example",
+  "version": "1.0.0",
+  "description": "Node.js app instrumented with OpenTelemetry for LGTM stack",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@opentelemetry/sdk-node": "^0.51.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.51.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.46.0",
+    "@opentelemetry/resources": "^1.24.0",
+    "@opentelemetry/semantic-conventions": "^1.24.0",
+    "express": "^4.19.0"
+  }
+}
